@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e63946">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Watts - Resistências Industriais</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="js/admin-init.js"></script>
+    <script src="js/sync-v2.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="header-actions">
+                <a href="carrinho.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            <div class="logo">
+                <a href="index.html">POWER <span>WATTS</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="produtos.html?categoria=todos">Produtos</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="login-adm.html" class="adm-link"><i class="fas fa-user-shield"></i> ADM</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Soluções Industriais em Resistências Elétricas</h1>
+            <p>Qualidade, durabilidade e eficiência para todas as suas necessidades de aquecimento industrial</p>
+            <a href="produtos.html?categoria=todos" class="btn btn-primary">Ver Produtos</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Categorias de Produtos</h2>
+            <div class="categories-grid" id="home-categories">
+                <!-- Categorias serão carregadas dinamicamente aqui -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products-section">
+        <div class="container">
+            <h2>Produtos em Destaque</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- Produtos serão carregados dinamicamente aqui -->
+                <p style="text-align: center; grid-column: span 3; padding: 40px; color: #999;">Carregando produtos...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>POWER WATTS</h3>
+                    <p>Especialistas em resistências elétricas industriais com mais de 15 anos de experiência no mercado. Qualidade e precisão em cada produto.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Links Úteis</h3>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="produtos.html?categoria=todos">Produtos</a></li>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                    <p><i class="fas fa-envelope"></i> contato@powerwatts.com.br</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Industrial, 1234 - São Paulo, SP</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Power Watts - Resistências Elétricas Industriais. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    
+    <script src="js/firebase-init.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/home-dynamic.js"></script>
+    <script src="js/carrinho.js"></script>
+    <script src="js/pwa-handler.js"></script>
+</body>
+</html>

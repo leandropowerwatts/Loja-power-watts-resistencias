@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e63946">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Administrativo - Power Watts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .login-container {
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 40px;
+            background: white;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .login-container h1 {
+            margin-bottom: 30px;
+            color: var(--secondary);
+        }
+        .login-form .form-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        .login-btn {
+            width: 100%;
+            margin-top: 10px;
+        }
+        .error-message {
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: none;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-container">
+            <div class="logo" style="margin-bottom: 20px;">
+                <a href="index.html">POWER <span>WATTS</span></a>
+            </div>
+            <h1>Área Administrativa</h1>
+            <div id="error-msg" class="error-message">E-mail ou senha incorretos.</div>
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required placeholder="adm@gmail.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary login-btn">Entrar</button>
+            </form>
+            <p style="margin-top: 20px;"><a href="index.html" style="color: var(--accent);"><i class="fas fa-arrow-left"></i> Voltar para a loja</a></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorMsg = document.getElementById('error-msg');
+
+            // Credenciais fornecidas pelo usuário
+            if (email === 'adm@gmail.com' && password === '152624Ni') {
+                localStorage.setItem('isAdmLoggedIn', 'true');
+                window.location.href = 'admin.html';
+            } else {
+                errorMsg.style.display = 'block';
+            }
+        });
+    </script>
+    <script src="js/pwa-handler.js"></script>
+</body>
+</html>
